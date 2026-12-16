@@ -10,8 +10,8 @@
 
 Pick one of the following options you find ideal for the situation:
 
-* Use GitHub private vulnerability reporting for this repository.
-* Contact the organization via [security@werecodent.com](mailto:security@werecodent.com).
+- Use GitHub private vulnerability reporting for this repository.
+- Contact the organization via [security@werecodent.com](mailto:security@werecodent.com).
 
 Please do not use public GitHub issues, discussions, or pull requests to report security vulnerabilities.
 

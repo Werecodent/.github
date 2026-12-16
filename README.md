@@ -1,4 +1,4 @@
-# <img src="images/Werecodent.svg" height=24px title="Logo" alt="" /> .github
+# <img src="images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> .github
 
 Contains all the default special files for the organization's repositories.
 
@@ -14,5 +14,6 @@ View the [license](LICENSE.txt) file for more details.
 
 ## Acknowledgments
 
-* [GitHub](https://github.com): For hosting code.
-* [Microsoft](https://visualstudio.microsoft.com/vs/features/net-development): For C# and editors.
+- [Prettier](https://github.com/prettier): For formatting code.
+- [GitHub](https://github.com): For hosting code.
+- [Microsoft](https://visualstudio.microsoft.com/vs/features/net-development): For C# and editors.

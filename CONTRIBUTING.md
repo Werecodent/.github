@@ -8,13 +8,13 @@ Make sure to refer to and follow the [code of conduct](./CODE_OF_CONDUCT.md). Fo
 
 ## Quality Requirements
 
-* No AI-generated LLM code contributions.
-* Digitally signed (see DCO below).
-* 100% test coverage.
-* Proper comments.
-* Updated documentation.
-* Follow the project code style.
-* No #region.
+- No AI-generated LLM code contributions.
+- Digitally signed (see DCO below).
+- 100% test coverage.
+- Proper comments.
+- Updated documentation.
+- Follow the project code style.
+- No #region.
 
 Pull requests will be reviewed thoroughly to maintain project quality.
 
@@ -29,7 +29,6 @@ Signed-off-by: FirstName LastName <email@mail.com>
 ```
 
 This can be accomplished manually or by using -s or --signoff when committing. Github can verify this signature with your GPG key, which you can learn about [here](https://help.github.com/articles/signing-commits-with-gpg/). By signing off your commits to this repository, you're confirming that you've read DCO and agree with it, which can be found at https://developercertificate.org/ or read below:
-
 
 ```
 Developer's Certificate of Origin 1.1
